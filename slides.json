@@ -1,6 +1,6 @@
 {
- "id": "f10455b00fd8",
- "published": "2026-12-04 21:16 UTC",
+ "id": "9cd9fbcd9cb8",
+ "published": "2026-12-04 21:21 UTC",
  "player": 3,
  "duration": 10.0,
  "slides": [
@@ -59,80 +59,104 @@
    "name": "012_TNI_Signage_2026-12-04_UTM_23_touchdesigner-roundtable-damaskus.png"
   },
   {
+   "src": "slides/08f2db0fff1792c7.jpg",
+   "name": "013_TNI_Signage_2026-12-04_UTM_24_touchdesigner-roundtable-xxxiv.png"
+  },
+  {
+   "src": "slides/753abaaf5445a564.jpg",
+   "name": "014_TNI_Signage_2026-12-04_UTM_25_touchdesigner-roundtable-xxxv.png"
+  },
+  {
+   "src": "slides/7feea82fff27ece9.jpg",
+   "name": "015_TNI_Signage_2026-12-04_UTM_26_touchdesigner-roundtable-xxxvi.png"
+  },
+  {
+   "src": "slides/eff2f830eb57cdc9.jpg",
+   "name": "016_TNI_Signage_2026-12-04_UTM_27_touchdesigner-roundtable-xxxvii.png"
+  },
+  {
+   "src": "slides/544a0b584f291665.jpg",
+   "name": "017_TNI_Signage_2026-12-04_UTM_28_touchdesigner-roundtable-xxxviii-2.png"
+  },
+  {
+   "src": "slides/a4bdca872c03467e.jpg",
+   "name": "018_TNI_Signage_2026-12-04_UTM_29_touchdesigner-roundtable-xxxix.png"
+  },
+  {
    "type": "video",
    "src": "videos/1a051ba620eace51.mp4",
    "duration": 37.0,
    "size": 27087978,
-   "name": "013_TNI_RTXXXVI_CM_Vert_signage.mp4"
+   "name": "019_TNI_RTXXXVI_CM_Vert_signage.mp4"
   },
   {
    "type": "video",
    "src": "videos/a8e29d022f60cbe5.mp4",
    "duration": 45.8,
    "size": 33122873,
-   "name": "014_TNI_RTXXXVII_CM_Vert_signage.mp4"
+   "name": "020_TNI_RTXXXVII_CM_Vert_signage.mp4"
   },
   {
    "src": "slides/69c276b6dcfa367b.png",
-   "name": "015_TNI_Signage_2026-11-09_UTM_11_learning-vvvv.png"
+   "name": "021_TNI_Signage_2026-11-09_UTM_11_learning-vvvv.png"
   },
   {
    "src": "slides/3c0d1cb5af816dea.jpg",
-   "name": "016_TNI_Signage_2026-10-05_UTM_14.png"
+   "name": "022_TNI_Signage_2026-10-05_UTM_14.png"
   },
   {
    "src": "slides/623f6b7563fb0cb1.jpg",
-   "name": "017_TNI_Signage_2026-10-05_UTM_13.png"
+   "name": "023_TNI_Signage_2026-10-05_UTM_13.png"
   },
   {
    "src": "slides/71aaedf184705bcf.jpg",
-   "name": "018_TNI_Signage_2026-10-05_UTM_14.png"
+   "name": "024_TNI_Signage_2026-10-05_UTM_14.png"
   },
   {
    "src": "slides/03ff9efeb1cafeaf.jpg",
-   "name": "019_TNI_Signage_2026-10-05_UTM_15.png"
+   "name": "025_TNI_Signage_2026-10-05_UTM_15.png"
   },
   {
    "src": "slides/55e1b8ac7342cb16.jpg",
-   "name": "020_TNI_Signage_2026-10-05_UTM_16.png"
+   "name": "026_TNI_Signage_2026-10-05_UTM_16.png"
   },
   {
    "src": "slides/e4d926e6a1b03f2d.jpg",
-   "name": "021_TNI_Signage_2026-10-05_UTM_17.png"
+   "name": "027_TNI_Signage_2026-10-05_UTM_17.png"
   },
   {
    "src": "slides/6ccf457153ecd6fc.jpg",
-   "name": "022_TNI_Signage_2026-10-05_UTM_18.png"
+   "name": "028_TNI_Signage_2026-10-05_UTM_18.png"
   },
   {
    "src": "slides/60e18b847c4692f7.jpg",
-   "name": "023_TNI_Signage_2026-10-05_UTM_19.png"
+   "name": "029_TNI_Signage_2026-10-05_UTM_19.png"
   },
   {
    "src": "slides/83d9d61819fcbfe5.png",
-   "name": "024_TNI_Signage_2026-10-05_UTM_20.png"
+   "name": "030_TNI_Signage_2026-10-05_UTM_20.png"
   },
   {
    "type": "video",
    "src": "videos/9a81e621e704dad4.mp4",
    "duration": 60.3,
    "size": 44077442,
-   "name": "025_TNI_RTXXXVIII_NLND_CM_Vert_signage.mp4"
+   "name": "031_TNI_RTXXXVIII_NLND_CM_Vert_signage.mp4"
   },
   {
    "src": "slides/8a93fd5074077205.png",
-   "name": "026_TNI_Signage_2026-10-05_UTM_21.png"
+   "name": "032_TNI_Signage_2026-10-05_UTM_21.png"
   },
   {
    "src": "slides/a72770566bdce09a.png",
-   "name": "027_TNI_Signage_2026-10-05_UTM_22.png"
+   "name": "033_TNI_Signage_2026-10-05_UTM_22.png"
   },
   {
    "type": "video",
    "src": "videos/58fa90e2cc982791.mp4",
    "duration": 22.7,
    "size": 15454709,
-   "name": "028_TNI_RTXXXV_CM_Vert_signage.mp4"
+   "name": "034_TNI_RTXXXV_CM_Vert_signage.mp4"
   }
  ]
 }
